@@ -61,8 +61,8 @@ linked repository.
 Let’s go ahead and create one for our angular (node) application.
 
 #### .travis.yml
-
-`language: node_js
+```YAML
+language: node_js
 node_js:
 - '6'
 before_install:
@@ -78,8 +78,7 @@ deploy:
   api_key:
     secure: generate yours using travis cli 
   app: angular-cd-demo
-`
-
+```
 I have selected **language** as node_js as I have used node server to run the
 angular application rather than using any web container.
 
